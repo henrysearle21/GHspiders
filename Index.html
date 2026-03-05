@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GHspiders</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:white;
+line-height:1.6;
+}
+
+/* BACKGROUND LOGO */
+
+body::before {
+  content: "";
+  position: absolute; /* changed from fixed */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("logo.jpg") center center no-repeat;
+  background-size: cover; /* covers whole screen */
+  opacity: 0.06;
+  z-index: -1;
+  min-height: 100%; 
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#111;
+border-bottom:1px solid #222;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#00ff9d;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-size:16px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00ff9d;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:600px;
+opacity:0.85;
+}
+
+.button{
+margin-top:30px;
+background:#00ff9d;
+color:black;
+padding:14px 28px;
+text-decoration:none;
+font-weight:bold;
+border-radius:6px;
+}
+
+/* SERVICES */
+
+.services{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+padding:70px 10%;
+gap:30px;
+}
+
+.card{
+background:#111;
+padding:30px;
+width:260px;
+border-radius:10px;
+border:1px solid #222;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#00ff9d;
+}
+
+.card h3{
+color:#00ff9d;
+margin-bottom:10px;
+}
+
+/* CONTENT SECTIONS */
+
+.section{
+padding:90px 20px;
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+.section h2{
+color:#00ff9d;
+margin-bottom:20px;
+font-size:34px;
+}
+
+/* CONTACT BOX */
+
+.contact{
+background:#111;
+padding:30px;
+border-radius:10px;
+border:1px solid #222;
+margin-top:20px;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+padding:25px;
+text-align:center;
+color:#aaa;
+margin-top:60px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:36px;
+}
+
+.services{
+flex-direction:column;
+align-items:center;
+}
+
+nav a{
+margin-left:15px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">GHspiders</div>
+
+<nav>
+
+<a href="#home">Home</a> <a href="#about">About</a> <a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<h1>Welcome to GHspiders</h1>
+
+
+<a href="#about" class="button">Learn More</a>
+
+</section>
+
+</section>
+
+<section class="section" id="about">
+
+<h2>About GHspiders</h2>
+
+<p>
+Welcome to GHspiders, your ultimate destination for all things spiders! Whether you’re a hobbyist, educator, or enthusiast, we are passionate about connecting people with these fascinating creatures. Our collection features a variety of spider species, each carefully cared for to ensure they are healthy and vibrant.
+
+We believe in educating and inspiring curiosity about the incredible world of spiders, from their unique behaviors to their important role in nature. Our team is dedicated to providing expert advice, detailed care guides, and exceptional customer service to help you create the perfect environment for your arachnid friends.
+
+We ship all across South Africa, ensuring that no matter where you are, you can bring the wonder of spiders right to your doorstep. Safe, reliable, and quick delivery is our promise to you.
+
+Discover the amazing world of spiders with us and let your fascination grow!
+</p>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2>Contact</h2>
+
+<div class="contact">
+
+<p><strong>Phone:</strong> 068 505 6691</p>
+
+<p><strong>Email:</strong> searlehen17@gmail.com</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 GHspiders</p>
+
+</footer>
+
+</body>
+</html>
